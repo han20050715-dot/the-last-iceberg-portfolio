@@ -3,82 +3,115 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f1e7">
-  <meta name="description" content="Watch a minute of Windows gameplay, meet Nivi in a sunset cinematic, and play The Last Iceberg in your browser.">
-  <meta property="og:title" content="The Last Iceberg · A playable Arctic adventure">
-  <meta property="og:description" content="Fit a path across the ice and trace a food web beneath it. Watch the game in motion or join Nivi in the browser edition.">
+  <meta name="theme-color" content="#10262e">
+  <meta name="description" content="A product management and game design case study. Follow Nivi through a five-chapter Arctic adventure, watch the Windows gameplay, and play the browser edition.">
+  <meta property="og:title" content="The Last Iceberg · Product &amp; Game Design">
+  <meta property="og:description" content="How a broken path became a five-chapter Arctic adventure. Play the game and explore the decisions behind it.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://han20050715-dot.github.io/the-last-iceberg-portfolio/media/nivi-at-sunset.jpg">
-  <meta property="og:image:alt" content="Nivi, a polar bear cub in a red scarf, by the sea at sunset.">
-  <title>The Last Iceberg · Film &amp; gameplay</title>
+  <meta property="og:image" content="https://han20050715-dot.github.io/the-last-iceberg-portfolio/media/title.jpg">
+  <meta property="og:image:alt" content="Nivi, a polar bear cub wearing a red scarf, at the sunlit edge of the sea ice.">
+  <title>The Last Iceberg · Product &amp; Game Design</title>
+  <link rel="preload" as="image" href="media/title.jpg">
   <link rel="stylesheet" href="style.css">
   <script src="film.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#film">Skip to the film</a>
-  <header class="mast wrap">
-    <a class="mark" href="#film">The Last Iceberg</a>
-    <nav aria-label="Main navigation">
-      <a href="#gameplay">Watch gameplay</a>
-      <a href="play/">Play the game</a>
-    </nav>
-  </header>
-  <main>
-    <section class="hero wrap" id="film" aria-labelledby="film-title">
-      <div class="intro">
-        <p class="label"><span class="rule"></span> Unreal Engine short film</p>
-        <h1 id="film-title">Nivi at<br><em>sunset.</em></h1>
-        <p class="blurb">A crack interrupts Nivi’s path across the sea ice. She takes one last step, blinks, and looks down.</p>
-        <button id="play" type="button" hidden><span id="play-icon" aria-hidden="true">▶</span><span id="play-text">Watch the film</span></button>
-      </div>
-      <figure class="screen">
-        <video id="short" preload="metadata" playsinline controls width="1920" height="1080" poster="media/nivi-at-sunset.jpg" aria-label="Nivi Discovers the Changing Ice" aria-describedby="film-caption">
-          <source src="media/nivi-at-sunset.mp4" type="video/mp4">
-          <a href="media/nivi-at-sunset.mp4">Open the original MP4</a>
-        </video>
-        <figcaption id="film-caption"><cite>Nivi Discovers the Changing Ice</cite><span>4 sec &nbsp;·&nbsp; 1080p &nbsp;·&nbsp; 24 fps</span></figcaption>
-      </figure>
-    </section>
-    <section class="gameplay wrap" id="gameplay" aria-labelledby="gameplay-title">
-      <div class="section-intro">
-        <div><p class="label"><span class="rule"></span> Windows gameplay</p><h2 id="gameplay-title">A way across the ice.</h2></div>
-        <p>Watch the player fit three drifting floes into a crossing for Nivi. Later, beneath the aurora, each click traces how food gives Arctic animals the energy to survive.</p>
-      </div>
-      <figure class="screen">
-        <video id="gameplay-reel" controls playsinline preload="metadata" width="1920" height="1080" poster="media/broken-ice.jpg" aria-label="The Last Iceberg gameplay highlights" aria-describedby="gameplay-caption">
-          <source src="media/gameplay.mp4" type="video/mp4">
-          <a href="media/gameplay.mp4">Watch the gameplay MP4</a>
-        </video>
-        <figcaption id="gameplay-caption"><cite>Broken Ice &amp; Connect Our World</cite><span>1 min 02 sec &nbsp;·&nbsp; 1080p &nbsp;·&nbsp; Original game audio</span></figcaption>
-      </figure>
-      <div class="gameplay-actions">
-        <a class="game-link" href="play/">Play the browser edition <span aria-hidden="true">→</span></a>
-        <a href="media/gameplay.mp4" download="TheLastIceberg-Gameplay.mp4">Download the gameplay reel</a>
-      </div>
-    </section>
-    <section class="craft" id="craft" aria-labelledby="craft-title">
-      <div class="wrap">
-        <div class="section-intro">
-          <div><p class="label"><span class="rule"></span> Behind the shot</p><h2 id="craft-title">Close enough to see a blink.</h2></div>
-          <p>The camera moves from Nivi’s paws to her face. For that close-up, her coat gained fine fibers, her eyes gained a clear outer layer, and the roll on her backpack gained a woven canvas surface.</p>
+  <a class="skip btn gold" href="#case-study">Skip to the case study</a>
+  <div class="shell">
+    <header class="mast">
+      <a class="wordmark" href="#home">The Last Iceberg</a>
+      <nav aria-label="Portfolio"><a class="btn link" href="#gameplay">Gameplay</a><a class="btn link" href="#case-study">Case study</a></nav>
+    </header>
+    <main>
+      <section id="home" aria-labelledby="game-title">
+        <div class="home-copy">
+          <p class="eyebrow">An interactive Arctic film</p>
+          <h1 id="game-title">The Last<br>Iceberg</h1>
+          <p class="lede">The ice has shifted. Help Nivi follow her friends back to the red ribbon that marks home.</p>
+          <div class="buttons"><a class="btn gold" href="play/">Begin the story</a><a class="btn" href="#gameplay">Watch gameplay</a></div>
         </div>
-        <figure class="pair">
-          <img src="media/character-comparison.jpg" width="1400" height="429" loading="lazy" alt="Side-by-side close-ups of Nivi under the same sunset light. The refined cub on the right has a finer coat and a textured canvas roll.">
-          <figcaption><span>Original character and cinematic close-up</span><span>Matched camera and lighting · Unreal Engine 5.9</span></figcaption>
+      </section>
+      <dl class="project-facts">
+        <div><dt>Practice</dt><dd>Product management &amp; game design</dd></div>
+        <div><dt>Audience</dt><dd>Children ages 8–12</dd></div>
+        <div><dt>Format</dt><dd>Five-chapter Arctic adventure</dd></div>
+        <div><dt>Platforms</dt><dd>Windows &amp; web</dd></div>
+      </dl>
+
+      <section id="gameplay" class="section" aria-labelledby="reel-title">
+        <div class="section-head">
+          <div><p class="eyebrow">Windows gameplay</p><h2 id="reel-title">A way across the ice.</h2></div>
+          <p>Watch a player turn three loose floes into a crossing for Nivi. Beneath the aurora, the same mouse traces a meal from plankton to seal.</p>
+        </div>
+        <figure>
+          <video id="gameplay-reel" controls playsinline preload="metadata" width="1920" height="1080" poster="media/broken-ice.jpg" aria-label="Windows gameplay highlights">
+            <source src="media/gameplay.mp4" type="video/mp4"><a href="media/gameplay.mp4">Open the gameplay reel</a>
+          </video>
+          <figcaption><span>Windows playthrough excerpts · 1:02 · 1080p · Game audio</span><a href="media/gameplay.mp4" download="TheLastIceberg-Gameplay.mp4">Download reel (MP4)</a></figcaption>
         </figure>
-      </div>
-    </section>
-    <section class="adventure wrap" id="adventure" aria-labelledby="game-title">
-      <img src="media/blue-caverns.jpg" width="1050" height="591" loading="lazy" alt="Gameplay still of Lumi and Nivi beside tall blue ice formations in the glacier cavern.">
-      <div>
-        <p class="label"><span class="rule"></span> Playable adventure</p>
-        <h2 id="game-title">Follow Nivi home.</h2>
-        <p>Her familiar path has broken apart. Fit the floes together, follow Lumi’s tracks or Siku’s call, and help Nivi find the red ribbon that marks home.</p>
-        <a class="game-link" href="play/">Begin the story <span aria-hidden="true">→</span></a>
-        <a class="store-link" href="https://cheesetaiyak1.itch.io/thelasticeberg">Also on itch.io</a>
-      </div>
-    </section>
-  </main>
-  <footer class="wrap"><span>The Last Iceberg</span><a href="media/nivi-at-sunset.mp4" download>Download the film (MP4)</a></footer>
+        <div class="buttons reel-cues" aria-label="Jump to a puzzle" hidden>
+          <button class="btn" type="button" data-cue="0">0:00 · Broken Ice</button><button class="btn" type="button" data-cue="41">0:41 · Connect Our World</button>
+        </div>
+      </section>
+
+      <section id="case-study" class="section" aria-labelledby="brief-title">
+        <p class="eyebrow">Product management</p><h2 id="brief-title">Give Nivi a reason to cross.</h2>
+        <div class="brief-grid">
+          <div class="quote"><p>“Help Nivi follow her friends back to the red ribbon that marks home.”</p><small>Player objective on the title screen</small></div>
+          <div class="decisions">
+            <h3>The brief</h3><p>A child should understand what Nivi wants before learning a control. The missing path makes the first puzzle personal. The red ribbon gives the journey a destination children can recognize when they see it again.</p>
+            <h3>My role</h3><p>I set the audience and creative direction, selected the sunset shot as the visual benchmark, and narrowed the release to two main puzzles. I prioritized readable mouse interactions and story pacing. Codex assisted with implementation and testing.</p>
+            <h3>The scope decision</h3><p>Three middle chapters became short discoveries. A player can follow a shell, inspect glacier ice, or listen to a station recorder, then continue after one discovery in each scene. Curious players can stay for the second.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="chapters" class="section" aria-labelledby="chapters-title">
+        <div class="section-head"><div><p class="eyebrow">Game design</p><h2 id="chapters-title">Inside the five chapters.</h2></div><p>Each scene asks for a different kind of attention. Explore the player’s action, the response on screen, and the reason for the design.</p></div>
+        <div id="chapter-tabs" class="chapter-tabs" hidden></div>
+        <div class="chapter-panels">
+          <article class="chapter" id="chapter-1" data-tab="Broken Ice">
+            <img src="media/broken-ice.jpg" width="1600" height="900" alt="Nivi watches three floes beside matching gaps in the ice." loading="lazy">
+            <div><p class="eyebrow">Chapter 1 · Spatial puzzle</p><h3>Broken Ice</h3><p>Turn a floe until its crack lines up, then set it in the gap. Players can drag or click the piece and its destination. When all three fit, Nivi tests the path with her paws.</p><p class="design-note">A second way to place a piece keeps a tricky drag from blocking the story.</p></div>
+          </article>
+          <article class="chapter" id="chapter-2" data-tab="Drifting Sea">
+            <img src="media/sea.jpg" width="1344" height="637" alt="Siku on a sea-ice floe above the shell moving in the water." loading="lazy">
+            <div><p class="eyebrow">Chapter 2 · Observation</p><h3>The Drifting Sea</h3><p>Choose the floating shell or Siku’s floe. The current carries both. Watching Siku’s resting place drift connects the movement of the water to an animal Nivi cares about.</p><p class="design-note">The shore choice changes who guides Nivi. Either route lets the player make the same discovery.</p></div>
+          </article>
+          <article class="chapter" id="chapter-3" data-tab="Blue Caverns">
+            <img src="media/blue-caverns.jpg" width="1050" height="591" alt="Lumi and Nivi stand together between blue glacier walls." loading="lazy">
+            <div><p class="eyebrow">Chapter 3 · Inspection</p><h3>The Blue Caverns</h3><p>Lift the lantern to uncover trapped air or examine a stripe of buried dust. Each clue shows something the glacier held onto as layers of snow became ice.</p><p class="design-note">A small detail the player uncovers becomes the evidence for the explanation.</p></div>
+          </article>
+          <article class="chapter" id="chapter-4" data-tab="Human Frontier">
+            <img src="media/station.jpg" width="1344" height="637" alt="Wind cups and a paper recorder sit on the Arctic research station bench." loading="lazy">
+            <div><p class="eyebrow">Chapter 4 · Cause and effect</p><h3>The Human Frontier</h3><p>Inspect the spinning wind cups or the moving pen. One measures the wind here and now. The other leaves a trace scientists can compare with years of observations.</p><p class="design-note">Two instruments make the difference between a single reading and a long record visible.</p></div>
+          </article>
+          <article class="chapter" id="chapter-5" data-tab="Food Web">
+            <img src="media/web.jpg" width="1344" height="637" alt="Nivi and her friends gather around a pool of plankton, fish and crustaceans." loading="lazy">
+            <div><p class="eyebrow">Chapter 5 · Ecosystem puzzle</p><h3>Connect Our World</h3><p>Link food to the animal that eats it. Turning the tide wheel moves the cod. The player then finds another meal for Siku before Nivi reaches the red ribbon.</p><p class="design-note">Changing one relationship gives the player a reason to reconsider the next link.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="craft" class="section" aria-labelledby="film-title">
+        <div class="section-head" id="film"><div><p class="eyebrow">Art direction</p><h2 id="film-title">Nivi at sunset.</h2></div><p>The camera comes close enough to see Nivi blink. This four-second Unreal Engine shot set the benchmark for her fur, eyes, scarf, and canvas pack.</p></div>
+        <div class="craft-grid">
+          <figure><video id="short" controls playsinline width="1920" height="1080" preload="metadata" poster="media/nivi-at-sunset.jpg" aria-label="Nivi Discovers the Changing Ice"><source src="media/nivi-at-sunset.mp4" type="video/mp4"><a href="media/nivi-at-sunset.mp4">Open the sunset film</a></video>
+          <figcaption><cite>Nivi Discovers the Changing Ice</cite><a href="media/nivi-at-sunset.mp4" download>Download film</a></figcaption></figure>
+          <figure class="comparison"><a href="media/character-comparison.jpg"><img src="media/character-comparison.jpg" width="1400" height="429" alt="Matched close-ups show Nivi’s original coat on the left and finer fur and backpack weave on the right." loading="lazy"></a><figcaption>Original and refined character in matched light. Select the image to inspect the fibers at full size.</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="section validation" aria-labelledby="validation-title">
+        <div><p class="eyebrow">Release evaluation</p><h2 id="validation-title">What the tests showed.</h2></div>
+        <div><h3>Can a player recover?</h3><p>Three input-driven Windows runs reached credits. A wrong floe placement and an out-of-order food link both produced guidance. All five partial checkpoints restored their interaction state.</p>
+          <h3>Does it run smoothly?</h3><p>On the Vagon A10G at 1080p, the unrecorded Lumi route averaged 89.7 FPS with a 57.8 FPS 1% low. The recorded Siku route measured 74.4 FPS and 42.9 FPS respectively.</p>
+          <p class="evidence"><a href="release-measurements.json" download>Download the route measurements (JSON)</a></p>
+          <h3>What still needs player research?</h3><p>Child enjoyment and comprehension remain open questions. In a future guardian-consented session, observe whether a first-time player can place a floe unaided and explain why Siku needs a different meal after the tide turns.</p>
+        </div>
+      </section>
+    </main>
+    <footer id="adventure"><a class="wordmark" href="#home">The Last Iceberg</a><div class="buttons"><a class="btn gold" href="play/">Play the browser edition</a><a href="https://github.com/han20050715-dot/the-last-iceberg-portfolio">GitHub</a><a href="https://cheesetaiyak1.itch.io/thelasticeberg">itch.io</a></div></footer>
+  </div>
 </body>
 </html>

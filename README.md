@@ -1,29 +1,30 @@
 # The Last Iceberg
 
-Nivi knows the way home until a familiar stretch of sea ice breaks apart. With Lumi the Arctic fox and Siku the ringed seal, she follows a red ribbon through five chapters of a changing Arctic.
+**Product management & game design case study** · An interactive Arctic adventure for ages 8–12.
 
-**[Watch the gameplay reel](https://han20050715-dot.github.io/the-last-iceberg-portfolio/#gameplay)** · **[Play the browser edition](https://han20050715-dot.github.io/the-last-iceberg-portfolio/play/)** · **[View the portfolio](https://han20050715-dot.github.io/the-last-iceberg-portfolio/)**
+[Explore the design case study](https://han20050715-dot.github.io/the-last-iceberg-portfolio/#case-study) · [Watch 62 seconds of Windows gameplay](https://han20050715-dot.github.io/the-last-iceberg-portfolio/#gameplay) · [Play the browser edition](https://han20050715-dot.github.io/the-last-iceberg-portfolio/play/)
 
-[![Watch the gameplay reel. Three loose ice floes lie between Nivi and the opposite bank.](media/broken-ice.jpg)](https://han20050715-dot.github.io/the-last-iceberg-portfolio/#gameplay)
+[![Nivi in her red scarf under the Arctic sun. Open the portfolio.](media/title.jpg)](https://han20050715-dot.github.io/the-last-iceberg-portfolio/)
 
-## Inside the game
+### The product decision
 
-The 62-second reel uses footage and sound from a playthrough of the final Unreal Engine Windows build. Watch the floes snap into place and Nivi cross them. Then follow the journey underground and beneath the ice, where the player links organisms in an Arctic food web. [Download the gameplay MP4](https://han20050715-dot.github.io/the-last-iceberg-portfolio/media/gameplay.mp4).
+Nivi’s familiar path has broken apart. Her goal is to get home to the red ribbon. The release centers two hands-on puzzles around that goal, with three shorter discovery chapters between them. A player can move on after the first discovery or stay to explore a second object. [Explore the five chapter designs](https://han20050715-dot.github.io/the-last-iceberg-portfolio/#chapters).
 
-| Reel time | What to look for |
-| --- | --- |
-| 0:00–0:28 | Broken Ice. The player fits the floes together and Nivi tests the crossing. |
-| 0:28–0:41 | Lumi in the blue cavern, then a glimpse of life beneath the ice. |
-| 0:41–1:02 | Connect Our World. Each choice adds a feeding relationship to the pool. |
+My contribution was setting the audience, directing the narrative and visual benchmark, deciding the scope, and prioritizing mouse accessibility. Codex assisted with implementation and testing. Generative AI tools assisted with writing and some environmental background art.
 
-The browser adaptation pairs scenes rendered in Unreal with click and drag controls. You can play all five chapters with a mouse. [Start Nivi’s journey](https://han20050715-dot.github.io/the-last-iceberg-portfolio/play/).
+### Two interactions to try
 
-## Nivi at sunset
+- **Broken Ice.** Drag the floes or select a floe and its gap. Turn a piece to match the crack, then watch Nivi cross. [Watch the opening interaction](https://han20050715-dot.github.io/the-last-iceberg-portfolio/media/gameplay.mp4#t=0,28).
+- **Connect Our World.** Build feeding relationships and turn the tide wheel. When the cod moves away, find a different meal for Siku. [Watch the ecosystem sequence](https://han20050715-dot.github.io/the-last-iceberg-portfolio/media/gameplay.mp4#t=41,62).
 
-[![Nivi approaches the edge of the sea ice at sunset](media/sunset-preview.gif)](https://han20050715-dot.github.io/the-last-iceberg-portfolio/#film)
+The browser adaptation combines rendered Unreal scenes with mouse and touch interaction. The gameplay reel was captured in the native Windows build. [Download the 1080p reel](https://han20050715-dot.github.io/the-last-iceberg-portfolio/media/gameplay.mp4).
 
-In *Nivi Discovers the Changing Ice*, the camera moves from Nivi’s paws to her face. She blinks and looks down at the crack. The four-second shot was rendered in Unreal Engine 5.9 using Movie Render Queue at 1920 × 1080 and 24 fps. The portfolio cover is taken from 2.29 seconds into the shot.
+### What the release tests established
 
-Fine fur fibers, an eyelid closing over the eye, and a woven canvas backpack roll give the close-up its detail. [Compare the same frame before and after the character pass](media/character-comparison.jpg).
+Three input-driven native runs reached credits. All five partial checkpoints restored their interaction state. On a Vagon A10G at 1080p, the unrecorded Lumi route averaged 89.7 FPS with a 57.8 FPS 1% low. The recorded Siku route averaged 74.4 FPS with a 42.9 FPS 1% low. [Inspect the route measurements](release-measurements.json).
 
-Generative AI tools assisted with code, writing and some environmental background art.
+A future guardian-consented study would observe whether children can place a floe without prompting and explain the changed feeding relationship in their own words. Enjoyment and understanding still require that research.
+
+### The cinematic benchmark
+
+*Nivi Discovers the Changing Ice* is a four-second Unreal Engine 5.9 Movie Render Queue shot. At 0:02.3 the camera catches the cub’s fur, her red scarf, and the reflection on the water. [Watch the sunset film](https://han20050715-dot.github.io/the-last-iceberg-portfolio/#film) · [Compare the matched character frames](media/character-comparison.jpg).

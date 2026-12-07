@@ -1,0 +1,40 @@
+{
+  "build": "The Last Iceberg, cinematic final Windows package",
+  "engine": "Unreal Engine 5.9",
+  "hardware": "NVIDIA A10G on Vagon",
+  "resolution": "1920x1080",
+  "renderer": "D3D12 / SM6",
+  "measurement": "First story click through credits. Input-level automated playthroughs. The 1% low is the reciprocal of the mean frame time of the slowest 1% of frames.",
+  "runs": [
+    {
+      "route": "Siku",
+      "recording_active": true,
+      "duration_seconds": 545.09,
+      "screen_skips": 0,
+      "input_events": 28,
+      "story_fps": {
+        "frames": 40504,
+        "average_fps": 74.36,
+        "one_percent_low_fps": 42.91,
+        "p99_ms": 21.04,
+        "worst_ms": 67.2,
+        "above_50ms": 2
+      }
+    },
+    {
+      "route": "Lumi",
+      "recording_active": false,
+      "duration_seconds": 528.6,
+      "screen_skips": 0,
+      "input_events": 28,
+      "story_fps": {
+        "frames": 47342,
+        "average_fps": 89.68,
+        "one_percent_low_fps": 57.83,
+        "p99_ms": 15.47,
+        "worst_ms": 58.8,
+        "above_50ms": 1
+      }
+    }
+  ]
+}
