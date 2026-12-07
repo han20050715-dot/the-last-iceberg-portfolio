@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f1e7">
-  <meta name="description" content="Watch Nivi at sunset, a four-second Unreal Engine cinematic from The Last Iceberg, and play the Arctic adventure.">
-  <meta property="og:title" content="The Last Iceberg — Nivi at sunset">
-  <meta property="og:description" content="A young polar bear pauses at a crack in the sea ice. Watch the film and step into Nivi’s Arctic adventure.">
+  <meta name="description" content="Watch a minute of Windows gameplay, meet Nivi in a sunset cinematic, and play The Last Iceberg in your browser.">
+  <meta property="og:title" content="The Last Iceberg · A playable Arctic adventure">
+  <meta property="og:description" content="Fit a path across the ice and trace a food web beneath it. Watch the game in motion or join Nivi in the browser edition.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="media/nivi-at-sunset.jpg">
-  <title>Nivi at sunset · The Last Iceberg</title>
+  <meta property="og:image" content="https://han20050715-dot.github.io/the-last-iceberg-portfolio/media/nivi-at-sunset.jpg">
+  <meta property="og:image:alt" content="Nivi, a polar bear cub in a red scarf, by the sea at sunset.">
+  <title>The Last Iceberg · Film &amp; gameplay</title>
   <link rel="stylesheet" href="style.css">
   <script src="film.js" defer></script>
 </head>
@@ -18,8 +19,8 @@
   <header class="mast wrap">
     <a class="mark" href="#film">The Last Iceberg</a>
     <nav aria-label="Main navigation">
-      <a href="#craft">Behind the shot</a>
-      <a href="#adventure">The game</a>
+      <a href="#gameplay">Watch gameplay</a>
+      <a href="play/">Play the game</a>
     </nav>
   </header>
   <main>
@@ -37,6 +38,23 @@
         </video>
         <figcaption id="film-caption"><cite>Nivi Discovers the Changing Ice</cite><span>4 sec &nbsp;·&nbsp; 1080p &nbsp;·&nbsp; 24 fps</span></figcaption>
       </figure>
+    </section>
+    <section class="gameplay wrap" id="gameplay" aria-labelledby="gameplay-title">
+      <div class="section-intro">
+        <div><p class="label"><span class="rule"></span> Windows gameplay</p><h2 id="gameplay-title">A way across the ice.</h2></div>
+        <p>Watch the player fit three drifting floes into a crossing for Nivi. Later, beneath the aurora, each click traces how food gives Arctic animals the energy to survive.</p>
+      </div>
+      <figure class="screen">
+        <video id="gameplay-reel" controls playsinline preload="metadata" width="1920" height="1080" poster="media/broken-ice.jpg" aria-label="The Last Iceberg gameplay highlights" aria-describedby="gameplay-caption">
+          <source src="media/gameplay.mp4" type="video/mp4">
+          <a href="media/gameplay.mp4">Watch the gameplay MP4</a>
+        </video>
+        <figcaption id="gameplay-caption"><cite>Broken Ice &amp; Connect Our World</cite><span>1 min 02 sec &nbsp;·&nbsp; 1080p &nbsp;·&nbsp; Original game audio</span></figcaption>
+      </figure>
+      <div class="gameplay-actions">
+        <a class="game-link" href="play/">Play the browser edition <span aria-hidden="true">→</span></a>
+        <a href="media/gameplay.mp4" download="TheLastIceberg-Gameplay.mp4">Download the gameplay reel</a>
+      </div>
     </section>
     <section class="craft" id="craft" aria-labelledby="craft-title">
       <div class="wrap">
@@ -56,7 +74,8 @@
         <p class="label"><span class="rule"></span> Playable adventure</p>
         <h2 id="game-title">Follow Nivi home.</h2>
         <p>Her familiar path has broken apart. Fit the floes together, follow Lumi’s tracks or Siku’s call, and help Nivi find the red ribbon that marks home.</p>
-        <a class="game-link" href="https://cheesetaiyak1.itch.io/thelasticeberg">Play the browser edition <span aria-hidden="true">↗</span></a>
+        <a class="game-link" href="play/">Begin the story <span aria-hidden="true">→</span></a>
+        <a class="store-link" href="https://cheesetaiyak1.itch.io/thelasticeberg">Also on itch.io</a>
       </div>
     </section>
   </main>

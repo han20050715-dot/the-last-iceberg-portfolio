@@ -25,3 +25,7 @@ control.addEventListener("click", async () => {
 });
 for (const event of ["play", "pause", "ended"]) film.addEventListener(event, showPlaybackState);
 control.hidden = false;
+
+const gameplay = document.getElementById("gameplay-reel");
+gameplay.addEventListener("play", () => film.pause());
+film.addEventListener("play", () => gameplay.pause());
