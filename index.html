@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e7">
+  <meta name="description" content="Watch Nivi at sunset, a four-second Unreal Engine cinematic from The Last Iceberg, and play the Arctic adventure.">
+  <meta property="og:title" content="The Last Iceberg — Nivi at sunset">
+  <meta property="og:description" content="A young polar bear pauses at a crack in the sea ice. Watch the film and step into Nivi’s Arctic adventure.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="media/nivi-at-sunset.jpg">
+  <title>Nivi at sunset · The Last Iceberg</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="film.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#film">Skip to the film</a>
+  <header class="mast wrap">
+    <a class="mark" href="#film">The Last Iceberg</a>
+    <nav aria-label="Main navigation">
+      <a href="#craft">Behind the shot</a>
+      <a href="#adventure">The game</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" id="film" aria-labelledby="film-title">
+      <div class="intro">
+        <p class="label"><span class="rule"></span> Unreal Engine short film</p>
+        <h1 id="film-title">Nivi at<br><em>sunset.</em></h1>
+        <p class="blurb">A crack interrupts Nivi’s path across the sea ice. She takes one last step, blinks, and looks down.</p>
+        <button id="play" type="button" hidden><span id="play-icon" aria-hidden="true">▶</span><span id="play-text">Watch the film</span></button>
+      </div>
+      <figure class="screen">
+        <video id="short" preload="metadata" playsinline controls width="1920" height="1080" poster="media/nivi-at-sunset.jpg" aria-label="Nivi Discovers the Changing Ice" aria-describedby="film-caption">
+          <source src="media/nivi-at-sunset.mp4" type="video/mp4">
+          <a href="media/nivi-at-sunset.mp4">Open the original MP4</a>
+        </video>
+        <figcaption id="film-caption"><cite>Nivi Discovers the Changing Ice</cite><span>4 sec &nbsp;·&nbsp; 1080p &nbsp;·&nbsp; 24 fps</span></figcaption>
+      </figure>
+    </section>
+    <section class="craft" id="craft" aria-labelledby="craft-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <div><p class="label"><span class="rule"></span> Behind the shot</p><h2 id="craft-title">Close enough to see a blink.</h2></div>
+          <p>The camera moves from Nivi’s paws to her face. For that close-up, her coat gained fine fibers, her eyes gained a clear outer layer, and the roll on her backpack gained a woven canvas surface.</p>
+        </div>
+        <figure class="pair">
+          <img src="media/character-comparison.jpg" width="1400" height="429" loading="lazy" alt="Side-by-side close-ups of Nivi under the same sunset light. The refined cub on the right has a finer coat and a textured canvas roll.">
+          <figcaption><span>Original character and cinematic close-up</span><span>Matched camera and lighting · Unreal Engine 5.9</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="adventure wrap" id="adventure" aria-labelledby="game-title">
+      <img src="media/blue-caverns.jpg" width="1050" height="591" loading="lazy" alt="Gameplay still of Lumi and Nivi beside tall blue ice formations in the glacier cavern.">
+      <div>
+        <p class="label"><span class="rule"></span> Playable adventure</p>
+        <h2 id="game-title">Follow Nivi home.</h2>
+        <p>Her familiar path has broken apart. Fit the floes together, follow Lumi’s tracks or Siku’s call, and help Nivi find the red ribbon that marks home.</p>
+        <a class="game-link" href="https://cheesetaiyak1.itch.io/thelasticeberg">Play the browser edition <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>The Last Iceberg</span><a href="media/nivi-at-sunset.mp4" download>Download the film (MP4)</a></footer>
+</body>
+</html>
